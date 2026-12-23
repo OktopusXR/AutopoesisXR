@@ -311,6 +311,26 @@ canvas.webgl{touch-action:none}
  #landing.art-cover{background:linear-gradient(0deg,#0D1114 5%,rgba(13,17,20,.91) 46%,rgba(13,17,20,.32) 100%),#0D1114 url('./assets/cosmo-fungi-about.webp') center top/cover no-repeat}
 }
 
+
+/* Palette derived from the experience's violet nebula and lilac lighting. */
+#landing .work-name,#landing .actions button.primary{
+ background:#C8B3F2;color:#201434;border-color:#C8B3F2;
+}
+#landing .eyebrow,#experienceFormat{color:#DAD0EE}
+#landing .options select{background:#241C36;border-color:#8C78BA;color:#F2EBFD}
+#landing .options input{accent-color:#C8B3F2}
+#landing #questGuide{background:#221A34D9;border-color:#79669D;color:#F2EBFD}
+#landing #questGuide summary,#landing .quest-guide-body{color:#F2EBFD}
+#landing #questFallback,#landing #questAddress{color:#D6C4F6}
+#landing .actions button:not(.primary){background:#251B3980;border-color:#A693C9;color:#F2EBFD}
+#landing #about{background:#D6C5EE;border-color:#A793C8;color:#251837}
+#landing #about summary,#landing #about summary::after{color:#251837}
+#landing .about-body{background:#EEE5F7;color:#2C2241}
+#landing .about-cover{background:linear-gradient(90deg,#D6C5EEEE,#D6C5EEC2 55%,#D6C5EE36),url('./assets/cosmo-fungi-about.webp') center/cover;color:#251837}
+#landing .about-credits,#landing .about-credits p,#landing .portrait-attributions{color:#3F315B}
+#landing .author-links a,#landing .about-credits a{color:#4D3675;border-color:#A793C8}
+#landing button:focus-visible,#landing summary:focus-visible,#landing a:focus-visible{outline-color:#C8B3F2}
+
 </style>
 <script type="importmap">{"imports":{
 "three":"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js",
@@ -386,7 +406,7 @@ canvas.webgl{touch-action:none}
     </nav>
    </section>
   </details>
-  <p class="foot">META QUEST 3 · WEBXR · <span id="revision">autopoesis-dimension-r19.12</span></p>
+  <p class="foot">META QUEST 3 · WEBXR · <span id="revision">autopoesis-dimension-r19.13</span></p>
  </div>
 </main>
 <p id="previewCaption" hidden></p>
