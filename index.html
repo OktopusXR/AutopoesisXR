@@ -283,6 +283,34 @@ canvas.webgl{touch-action:none}
  #landing #about{grid-column:1/-1;grid-row:7;margin-top:10px}
 }
 
+
+/* Restore the original atmospheric WebXR backdrop; retain the editorial layout. */
+#landing{
+ background:linear-gradient(90deg,rgba(13,17,20,.95),rgba(13,17,20,.66) 40%,transparent 80%),linear-gradient(0deg,#0D1114,transparent 72%);
+ color:#E9E5DD;
+}
+#landing.art-cover{
+ background:linear-gradient(90deg,rgba(13,17,20,.96),rgba(13,17,20,.76) 46%,rgba(13,17,20,.26)),linear-gradient(0deg,#0D1114,transparent 65%),#0D1114 url('./assets/cosmo-fungi-about.webp') center right/cover no-repeat;
+}
+#landing .eyebrow,#experienceFormat{color:#D2E1D5}
+#landing h1{color:#E9E5DD}
+#landing .work-name{color:#152b24}
+#landing h1 .subtitle{color:#F0E0D2}
+#landing .lede{color:#F0EAE1}
+#landing #journeyHint,#landing .options,#landing #status{color:#E1E7DD}
+#landing .options select{background:#1e3028;color:#F0EAE1;border-color:#83a18d}
+#landing .options input{accent-color:#a9e6c7}
+#landing #questGuide{background:#1c3028cf;border-color:#648575;color:#F0EAE1}
+#landing #questGuide summary,#landing .quest-guide-body{color:#F0EAE1}
+#landing #questFallback,#landing #questAddress{color:#B9E8CD}
+#landing .actions button{color:#E9F2E7;border-color:#92B0A0;background:#16241f80}
+#landing .actions button.primary{background:#cafe60;color:#152b24;border-color:#cafe60}
+#landing button:focus-visible,#landing summary:focus-visible,#landing a:focus-visible{outline-color:#cafe60}
+@media(max-width:660px){
+ #landing{background:linear-gradient(0deg,#0D1114 10%,rgba(13,17,20,.92) 45%,transparent 100%)}
+ #landing.art-cover{background:linear-gradient(0deg,#0D1114 5%,rgba(13,17,20,.91) 46%,rgba(13,17,20,.32) 100%),#0D1114 url('./assets/cosmo-fungi-about.webp') center top/cover no-repeat}
+}
+
 </style>
 <script type="importmap">{"imports":{
 "three":"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js",
@@ -358,7 +386,7 @@ canvas.webgl{touch-action:none}
     </nav>
    </section>
   </details>
-  <p class="foot">META QUEST 3 · WEBXR · <span id="revision">autopoesis-dimension-r19.11</span></p>
+  <p class="foot">META QUEST 3 · WEBXR · <span id="revision">autopoesis-dimension-r19.12</span></p>
  </div>
 </main>
 <p id="previewCaption" hidden></p>
