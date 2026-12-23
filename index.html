@@ -441,6 +441,12 @@ canvas.webgl{touch-action:none}
 @media(max-width:340px){#landing .author-links{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){#landing .author-links a{transition:none}}
 
+
+/* Language selection belongs with the entry actions, inside the QR guide. */
+#landing #questGuide .quest-language{display:flex;align-items:center;gap:12px;margin:0 0 14px;padding:0;color:#F2EBFD}
+#landing #questGuide .quest-language label{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#landing #questGuide .quest-language select{min-height:44px;color:#F2EBFD;background:#241C36;border:1px solid #A693C9;border-radius:8px}
+
 </style>
 <script type="importmap">{"imports":{
 "three":"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js",
@@ -456,9 +462,6 @@ canvas.webgl{touch-action:none}
   <p class="lede" id="tagline">Recordar que somos del universo.</p>
   <p id="journeyHint">Explora una red viva que se rehace a sí misma, inspirada en la autopoiesis de Humberto Maturana y Francisco Varela.</p>
   <div class="options">
-   <label><span id="langLabel">Idioma</span>
-    <select id="lang"><option value="es">Español</option><option value="en">English</option></select>
-   </label>
    <label><input id="sound" type="checkbox" checked><span id="soundLabel">Sonido</span></label>
    <label><input id="subs" type="checkbox" checked><span id="subsLabel">Subtítulos</span></label>
   </div>
@@ -480,6 +483,11 @@ canvas.webgl{touch-action:none}
     </div>
    </div>
    <div class="quest-entry">
+    <div class="options quest-language">
+   <label><span id="langLabel">Idioma</span>
+    <select id="lang"><option value="es">Español</option><option value="en">English</option></select>
+   </label>
+    </div>
     <div class="actions">
    <button id="enter" class="primary" disabled>Entrar</button>
    <button id="enterPortal" type="button" disabled hidden>Entrar al portal</button>
@@ -524,7 +532,7 @@ canvas.webgl{touch-action:none}
     </nav>
    </section>
   </details>
-  <p class="foot">META QUEST 3 · WEBXR · <span id="revision">autopoesis-dimension-r19.19</span></p>
+  <p class="foot">META QUEST 3 · WEBXR · <span id="revision">autopoesis-dimension-r19.20</span></p>
  </div>
 </main>
 <p id="previewCaption" hidden></p>
