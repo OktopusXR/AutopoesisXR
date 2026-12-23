@@ -200,6 +200,17 @@ canvas.webgl{touch-action:none}
 .quest-browser #landing .options{margin:12px 0}
 .quest-browser #landing #questGuide{margin-top:20px}
 
+
+@media(max-height:450px) and (min-width:661px){
+ #landing,.quest-browser #landing{padding-block:12px}
+ #landing h1,.quest-browser #landing h1{font-size:clamp(42px,8vw,72px);line-height:.93;margin:7px 0 9px}
+ #landing .subtitle{margin-top:.3em;font-size:13px}
+ #experienceFormat{margin-bottom:3px;font-size:12px}
+ #landing .lede{font-size:16px;margin:0 0 7px}
+ #journeyHint{font-size:13px;margin:0 0 7px;max-width:70ch}
+ #landing .options{margin:8px 0;gap:8px 16px}
+}
+
 </style>
 <script type="importmap">{"imports":{
 "three":"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js",
@@ -275,7 +286,7 @@ canvas.webgl{touch-action:none}
     </nav>
    </section>
   </details>
-  <p class="foot">META QUEST 3 · WEBXR · <span id="revision">autopoesis-dimension-r19.09</span></p>
+  <p class="foot">META QUEST 3 · WEBXR · <span id="revision">autopoesis-dimension-r19.10</span></p>
  </div>
 </main>
 <p id="previewCaption" hidden></p>
