@@ -428,6 +428,19 @@ canvas.webgl{touch-action:none}
 @media(max-width:380px){#landing #questGuide .quest-entry .actions{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){#landing #questGuide .quest-entry .actions button{transition:none}}
 
+
+/* External author links share the editorial lavender language of the landing. */
+#landing .author-links{gap:10px;align-items:stretch}
+#landing .author-links a{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:11px 15px;background:#C8B3F2;color:#281A3D;border:0;border-radius:10px;box-shadow:none;font:600 14px/1.25 "DM Sans",system-ui,sans-serif;letter-spacing:-.015em;text-decoration:none;transition:background-color .18s,color .18s}
+#landing .author-links a::after{content:"↗";font:500 16px/1 system-ui,sans-serif;flex:none}
+#landing .author-links a#authorWebsite{background:#33234D;color:#F1E8FF}
+#landing .author-links a:hover{background:#AE96E0;color:#281A3D}
+#landing .author-links a#authorWebsite:hover{background:#50386E;color:#fff}
+#landing .author-links a:focus-visible{outline:3px solid #65478C;outline-offset:3px}
+@media(max-width:660px){#landing .author-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#landing .author-links a{min-width:0;min-height:50px;padding:10px 12px;overflow-wrap:anywhere}#landing .author-links a#authorVideo{grid-column:1/-1}}
+@media(max-width:340px){#landing .author-links{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){#landing .author-links a{transition:none}}
+
 </style>
 <script type="importmap">{"imports":{
 "three":"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js",
@@ -511,7 +524,7 @@ canvas.webgl{touch-action:none}
     </nav>
    </section>
   </details>
-  <p class="foot">META QUEST 3 · WEBXR · <span id="revision">autopoesis-dimension-r19.18</span></p>
+  <p class="foot">META QUEST 3 · WEBXR · <span id="revision">autopoesis-dimension-r19.19</span></p>
  </div>
 </main>
 <p id="previewCaption" hidden></p>
